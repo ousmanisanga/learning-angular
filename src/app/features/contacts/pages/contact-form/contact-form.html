@@ -1,0 +1,13 @@
+<h2>Ajouter contact</h2>
+
+<form (ngSubmit)="addContact()">
+
+    <input type="text" [(ngModel)]="contact.name" name="name" placeholder="Nom">
+
+    <input type="email" [(ngModel)]="contact.email" name="email" placeholder="Email">
+
+    <input type="text" [(ngModel)]="contact.phone" name="phone" placeholder="Téléphone">
+
+    <button type="submit">Créer</button>
+
+</form>

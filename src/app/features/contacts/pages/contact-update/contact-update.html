@@ -1,0 +1,14 @@
+<!-- Contact Update Form   -->
+<h2>Modifier le contact</h2>
+<form (ngSubmit)="updateContactById()">
+    <label for="name">Nom:</label>
+    <input type="text" id="name" [(ngModel)]="contactForm.name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" [(ngModel)]="contactForm.email" name="email" required>
+
+    <label for="phone">Téléphone:</label>
+    <input type="text" id="phone" [(ngModel)]="contactForm.phone" name="phone">
+
+    <button type="submit">Mettre à jour</button>
+</form>
